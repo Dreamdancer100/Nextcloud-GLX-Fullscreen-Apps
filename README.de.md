@@ -56,7 +56,7 @@ Ist die Kopfleiste ausgeblendet, sitzt am oberen Rand ein schmaler Reiter mit ei
 Ein Vollbild-Symbol neben Suche und Glocke lässt dich die Leiste auch dort ausblenden, wo es nicht fest eingestellt ist. 🔘
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/header-icon.png" alt="Das Vollbild-Symbol in der Kopfleiste" width="850">
+  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/icon-header-section.png" alt="Das Vollbild-Symbol in der Kopfleiste" width="850">
 </p>
 
 ---
