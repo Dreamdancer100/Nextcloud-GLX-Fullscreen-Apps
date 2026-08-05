@@ -56,7 +56,7 @@ While the header is hidden, a slim tab with an arrow sits at the top edge. One t
 An optional fullscreen icon next to search and notifications lets you hide the bar even in apps that are not configured to hide it. 🔘
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/header-icon.png" alt="The fullscreen icon in the header bar" width="850">
+  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/icon-header-section.png" alt="The fullscreen icon in the header bar" width="850">
 </p>
 
 ---
