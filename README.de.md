@@ -29,6 +29,26 @@ Genau da setzt diese App an. Du legst **pro App** fest, ob die Kopfleiste weiche
 
 ---
 
+## 📖 Über GLX-Fullscreen-Apps für Nextcloud
+
+### Vollbild für deine Nextcloud-Apps
+
+GLX Fullscreen Apps blendet die Nextcloud-Kopfleiste aus, damit eine App den ganzen Bildschirm bekommt. Das klappt mit jeder Nextcloud-App, zum Beispiel GLX Radio, Notizen oder Kalender.
+
+### Du entscheidest pro App
+
+Der Browser verrät jeder Seite, ob sie als Verknüpfung vom Startbildschirm oder in einem normalen Tab läuft, und genau das nutzt GLX Fullscreen Apps: Für jede App legst du fest, ob sie immer, nur bei Verknüpfungen vom Startbildschirm oder nie im Vollbild startet. So startet dein Radio-Symbol auf dem Handy ohne Menü, während dieselbe App im Browser ganz normal aussieht.
+
+### Immer ein Weg zurück
+
+Ein kleiner Reiter am oberen Rand oder das Symbol in der Kopfleiste holt die Nextcloud-Kopfleiste jederzeit zurück.
+
+### Kostenlos und offen
+
+Kostenlos und Open Source unter der AGPL, für Nextcloud 31 bis 34.
+
+---
+
 ## 📸 Überblick & Bildschirmfotos
 
 ### 1️⃣ Die Einstellungsseite
@@ -36,7 +56,7 @@ Genau da setzt diese App an. Du legst **pro App** fest, ob die Kopfleiste weiche
 Oben zwei Grundschalter, darunter **jede aktive App mit ihrer eigenen Auswahl**. Die Liste liest sich selbst aus den aktiven Apps aus — installierst du eine neue, taucht sie hier von allein auf. Eine Suche hält das Ganze übersichtlich, sobald zwei Dutzend Apps zusammenkommen. ⚙️
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/settings.png" alt="Einstellungsseite" width="850">
+  <img src="screenshots/01-settings.jpg" alt="Einstellungsseite" width="850">
 </p>
 
 ---
@@ -46,7 +66,7 @@ Oben zwei Grundschalter, darunter **jede aktive App mit ihrer eigenen Auswahl**.
 Ist die Kopfleiste ausgeblendet, sitzt am oberen Rand ein schmaler Reiter mit einem Pfeil. Ein Tipp holt die Leiste zurück, ein weiterer schickt sie wieder weg. Keine Sackgassen. ↩️
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/tab.png" alt="Der Reiter am oberen Rand" width="850">
+  <img src="screenshots/02-tab.jpg" alt="Der Reiter am oberen Rand" width="850">
 </p>
 
 ---
@@ -56,7 +76,7 @@ Ist die Kopfleiste ausgeblendet, sitzt am oberen Rand ein schmaler Reiter mit ei
 Ein Vollbild-Symbol neben Suche und Glocke lässt dich die Leiste auch dort ausblenden, wo es nicht fest eingestellt ist. 🔘
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/icon-header-section.png" alt="Das Vollbild-Symbol in der Kopfleiste" width="850">
+  <img src="screenshots/03-icon-header-section.jpg" alt="Das Vollbild-Symbol in der Kopfleiste" width="850">
 </p>
 
 ---

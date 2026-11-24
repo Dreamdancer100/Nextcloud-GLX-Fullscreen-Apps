@@ -29,6 +29,26 @@ That is exactly where this app steps in. You decide **per app** whether the head
 
 ---
 
+## 📖 About GLX-Fullscreen-Apps for Nextcloud
+
+### Full screen for your Nextcloud apps
+
+GLX Fullscreen Apps hides the Nextcloud header so that an app gets the whole screen. It works with any Nextcloud app, for example GLX Radio, Notes or Calendar.
+
+### You decide per app
+
+The browser tells every page whether it runs as a home-screen shortcut or in a normal tab, and GLX Fullscreen Apps uses exactly that: for every app you decide whether it starts in full screen always, only when opened from a home-screen shortcut, or never. So your radio icon on the phone starts without the menu, while the same app looks completely normal in the browser.
+
+### Always a way back
+
+A small tab at the top edge or the icon in the header brings the Nextcloud header back at any time.
+
+### Free and open
+
+Free and open source under the AGPL, for Nextcloud 31 to 34.
+
+---
+
 ## 📸 Overview & Screenshots
 
 ### 1️⃣ Settings Page
@@ -36,7 +56,7 @@ That is exactly where this app steps in. You decide **per app** whether the head
 Two main switches at the top, then **every enabled app with its own three-way selector**. The list reads itself from your active apps — install a new one and it shows up here on its own. A search box keeps things manageable once you have two dozen apps. ⚙️
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/settings.png" alt="Settings Page" width="850">
+  <img src="screenshots/01-settings.jpg" alt="Settings Page" width="850">
 </p>
 
 ---
@@ -46,7 +66,7 @@ Two main switches at the top, then **every enabled app with its own three-way se
 While the header is hidden, a slim tab with an arrow sits at the top edge. One tap brings the bar back, another sends it away again. No dead ends. ↩️
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/tab.png" alt="The tab at the top edge" width="850">
+  <img src="screenshots/02-tab.jpg" alt="The tab at the top edge" width="850">
 </p>
 
 ---
@@ -56,7 +76,7 @@ While the header is hidden, a slim tab with an arrow sits at the top edge. One t
 An optional fullscreen icon next to search and notifications lets you hide the bar even in apps that are not configured to hide it. 🔘
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dreamdancer100/Nextcloud-GLX-Fullscreen-Apps/main/icon-header-section.png" alt="The fullscreen icon in the header bar" width="850">
+  <img src="screenshots/03-icon-header-section.jpg" alt="The fullscreen icon in the header bar" width="850">
 </p>
 
 ---
