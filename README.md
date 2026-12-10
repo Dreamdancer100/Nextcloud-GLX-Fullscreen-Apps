@@ -126,6 +126,55 @@ If the mode matches, a marker is added to the page body that hides the header. T
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+As of version **1.0.5**.
+
+### 🖥️ Modes per app
+
+| Mode | Header bar |
+|---|---|
+| **Off** | stays visible (default) |
+| **Only via shortcut** | disappears only when the app runs from a home-screen shortcut |
+| **Always** | hidden everywhere, also on the computer |
+
+- 📱 Shortcuts are recognised on **iOS** (`navigator.standalone`) and **Android** (`display-mode` standalone, fullscreen or minimal-ui).
+- 🚫 The Nextcloud settings pages and the app itself are always excluded, so you cannot lock yourself out.
+
+### ↩️ Getting back
+
+- 🔽 A slim **tab at the top edge** (▾ / ▴) shows and hides the header bar.
+- 🔘 A **full-screen icon in the header bar** toggles it on the fly in any app. **Right-click** on it opens the settings.
+- 🧠 A manual choice stays for the whole visit, also when you switch pages.
+
+### ⚙️ Settings
+
+Found under **Settings → Administration → GLX-Fullscreen-Apps**.
+
+- ☑️ Main switch **"GLX-Vollbild aktiv"** (full screen on)
+- ☑️ **"Show toggle icon in the header bar"**
+- 📋 **"Your apps"**: reads itself from all active apps, sorted alphabetically; newly installed apps appear on their own. **14** system components without their own interface (e.g. Theming, Comments, System tags) and the app itself are hidden.
+- 🔍 Search box **"Search app …"**, three buttons per app (Off, Only via shortcut, Always), then **Save**.
+
+### 📋 Key facts
+
+| | |
+|---|---|
+| Nextcloud | 31 to 34 |
+| PHP | 8.0 or later |
+| Dependencies | none |
+| Interface | German |
+| Licence | AGPL-3.0-or-later |
+
+### 🤝 Working with other GLX programs
+
+- 📸 **GLX Photo Manager** (GLX-Photo-Zentrale) has its own entry in the app menu and therefore shows up in the "Your apps" list. That way the Photo-Zentrale can start without the header bar if you want.
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - ☁️ Nextcloud (compatible with recent major versions)

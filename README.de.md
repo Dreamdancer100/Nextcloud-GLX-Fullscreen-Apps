@@ -126,6 +126,55 @@ Passt die Betriebsart, bekommt der Seitenkörper eine Kennzeichnung, die die Kop
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Stand: Version **1.0.5**.
+
+### 🖥️ Betriebsarten je App
+
+| Betriebsart | Kopfleiste |
+|---|---|
+| **Aus** | bleibt sichtbar (Voreinstellung) |
+| **Nur bei Verknüpfung** | verschwindet nur, wenn die App über eine Verknüpfung vom Startbildschirm läuft |
+| **Immer** | ist überall ausgeblendet, auch am Rechner |
+
+- 📱 Verknüpfung wird auf **iOS** (`navigator.standalone`) und **Android** (`display-mode` standalone, fullscreen oder minimal-ui) erkannt.
+- 🚫 Die Einstellungsseiten von Nextcloud und der App selbst sind immer ausgenommen, du sperrst dich nicht aus.
+
+### ↩️ Wieder zurück
+
+- 🔽 Ein schmaler **Reiter am oberen Rand** (▾ / ▴) blendet die Kopfleiste ein und wieder aus.
+- 🔘 Ein **Vollbild-Symbol in der Kopfleiste** schaltet in jeder App spontan um. **Rechtsklick** darauf führt zu den Einstellungen.
+- 🧠 Eine Entscheidung von Hand gilt für den ganzen Besuch, auch beim Wechsel zwischen Seiten.
+
+### ⚙️ Einstellungen
+
+Zu finden unter **Einstellungen → Verwaltung → GLX-Fullscreen-Apps**.
+
+- ☑️ Hauptschalter **„GLX-Vollbild aktiv“**
+- ☑️ **„Symbol zum Umschalten in der Kopfleiste anzeigen“**
+- 📋 **„Deine Apps“**: liest sich selbst aus allen aktiven Apps, alphabetisch sortiert, neu installierte Apps erscheinen von allein. **14** Systembausteine ohne eigene Oberfläche (z. B. Theming, Kommentare, System-Tags) und die App selbst sind ausgeblendet.
+- 🔍 Suchfeld **„App suchen …“**, je App drei Knöpfe (Aus, Nur bei Verknüpfung, Immer), dann **Speichern**.
+
+### 📋 Eckdaten
+
+| | |
+|---|---|
+| Nextcloud | 31 bis 34 |
+| PHP | ab 8.0 |
+| Abhängigkeiten | keine |
+| Oberfläche | Deutsch |
+| Lizenz | AGPL-3.0-or-later |
+
+### 🤝 Zusammenspiel mit anderen GLX Programmen
+
+- 📸 **GLX Photo Manager** (GLX-Photo-Zentrale) hat einen eigenen Eintrag im App-Menü und taucht damit in der Liste „Deine Apps“ auf. So startet die Photo-Zentrale auf Wunsch ohne Kopfleiste.
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Voraussetzungen
 
 - ☁️ Nextcloud (mit den aktuellen Hauptversionen verträglich)
