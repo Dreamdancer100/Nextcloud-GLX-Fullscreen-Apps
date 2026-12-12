@@ -206,8 +206,6 @@ GLX Fullscreen Apps belongs to these GLX program groups:
 
 **Nextcloud apps & helpers** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-nextcloud&type=repositories)
 - [GLX Mail Guard](https://github.com/Dreamdancer100/GLX-Mail-Guard) – Nextcloud app: one block list for all mail accounts
-- [GLX Photo Manager](https://github.com/Dreamdancer100/GLX-Photo-Manager-Nextcloud-App-) – Nextcloud app that sorts and cleans up photo collections
-- [GLX Mail Reload](https://github.com/Dreamdancer100/Nextcloud-GLX-Mail-Reload) – Nextcloud app that keeps Nextcloud Mail up to date
 - [GLX Radio Nextcloud](https://github.com/Dreamdancer100/Nextcloud-GLX-Radio) – internet radio inside your Nextcloud
 - [GLX Passwords](https://github.com/Dreamdancer100/GLX-Passwords) – Firefox password assistant for Nextcloud Passwords
 - [GLX Senden An](https://github.com/Dreamdancer100/GLX-Senden-An) – Firefox add-on that sends images to your Nextcloud
